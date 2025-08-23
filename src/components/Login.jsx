@@ -13,7 +13,6 @@ const Login = () => {
     e.preventDefault();
     try {
       const data = await userLogin(email, password);
-      console.log("this is coming as response in login", data);
       if (data.response?.status === 401) {
         alert("User doesn't exist! Please Signup");
       }

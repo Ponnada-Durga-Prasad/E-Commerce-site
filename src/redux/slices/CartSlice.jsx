@@ -3,7 +3,6 @@ import { createSlice } from "@reduxjs/toolkit";
 const initialState = {
   cart: JSON.parse(localStorage.getItem("cart")) || [],
 };
-console.log(initialState.cart);
 
 const CartSlice = createSlice({
   name: "cart",
@@ -13,8 +12,6 @@ const CartSlice = createSlice({
       state.cart.push({ ...action.payload, quantity: 1 });
     },
     INCREASE_QUANTITY: (state, action) => {
-      console.log(action);
-
       state.cart = state.cart.map((item) =>
         item.id === action.payload.id
           ? { ...item, quantity: item.quantity + 1 }

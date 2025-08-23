@@ -11,14 +11,12 @@ const Address = () => {
   const [isAddressClicked, setIsAddressClicked] = useState(false);
   const dispatch = useDispatch();
   const { address } = useSelector((state) => state.address);
-  console.log("address from redux", address);
   const [addressData, setAddressData] = useState({
     name: "",
     phoneNumber: "",
     address: "",
     landmark: "",
   });
-  console.log(address);
 
   function handleShowAddress(e) {
     e.preventDefault();
@@ -35,12 +33,10 @@ const Address = () => {
     setAddressData({ ...addressData, [name]: value });
   }
   function handleSelectedAddress(id) {
-    console.log("selected address", id);
     dispatch(SET_DELIVERY_ADDRESS({ id }));
   }
   function handlePayout() {
     const isSelectedAddress = [...address].find((add) => add.isSelected);
-    console.log("selcted address before placing order", isSelectedAddress);
     if (isSelectedAddress) {
       navigate("/confirm-order");
     } else {

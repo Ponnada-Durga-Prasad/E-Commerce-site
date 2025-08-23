@@ -12,8 +12,6 @@ const CategorySlice = createSlice({
   initialState,
   reducers: {
     CATEGORY_FETCHING_SUCCESS: (state, action) => {
-      console.log("before data in categories", state.categories);
-
       state.categories = action.payload.categories;
     },
     SET_SELECTED_CATEGORY: (state, action) => {

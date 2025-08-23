@@ -10,7 +10,6 @@ import { ADD_TO_WISHLIST } from "../redux/slices/WishListSlice";
 const HorizontalProductCard = ({ product }) => {
   const { wishlist } = useSelector((state) => state.wishlist);
   const dispatch = useDispatch();
-  console.log(product);
   function increaseQuantity(id) {
     dispatch(INCREASE_QUANTITY({ id }));
   }

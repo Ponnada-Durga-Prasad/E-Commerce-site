@@ -35,7 +35,7 @@ const PayUCheckout = () => {
       data.udf4
     )}|${clean(data.udf5)}||||||eCwWELxi`;
 
-    console.log("Hash String →", hashString); // 🐞 Debug
+    // console.log("Hash String →", hashString); // 🐞 Debug
     return sha512(hashString).toString();
   };
   function handleSubmit() {

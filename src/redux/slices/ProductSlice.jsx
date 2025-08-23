@@ -19,7 +19,6 @@ const ProductsSlice = createSlice({
       };
     },
     PRODUCTS_FETCHING_SUCCESS: (state, action) => {
-      console.log(action);
       return {
         ...state,
         error: null,

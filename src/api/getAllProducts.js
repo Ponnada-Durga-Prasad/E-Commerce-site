@@ -5,7 +5,6 @@ export const getAllProducts = async () => {
   const url = `${BaseUrl}/products`;
   try {
     const res = await axios.get(url);
-    console.log("products data", res.data);
     return res.data;
   } catch (error) {
     return error;

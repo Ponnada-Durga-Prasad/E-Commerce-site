@@ -31,7 +31,6 @@ const SignUp = () => {
         email: formData.email,
       }
     );
-    console.log("availble or not", res.data.isAvailable);
     if (!isChecked) {
       alert("Please! accpet the terms and conditions");
       return;
@@ -59,8 +58,6 @@ const SignUp = () => {
       );
       navigate("/login");
       // console.log(response.data);
-
-      console.log("Signup success:", response.data);
     } catch (err) {
       dispatch(SIGNUP_FAILURE(err.response?.data?.message || "Signup failed"));
       console.error("Signup error:", err);

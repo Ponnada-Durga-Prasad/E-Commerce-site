@@ -14,7 +14,6 @@ const Sidebar = () => {
   const { categories, categoryProducts, selectedCategory } = useSelector(
     (state) => state.categories
   );
-  console.log(categories);
   const { products } = useSelector((state) => state.products);
   const handleCategroy = (categoryName) => {
     dispatch(SET_SELECTED_CATEGORY({ category: categoryName }));
@@ -26,8 +25,6 @@ const Sidebar = () => {
     }
   };
   function handlePriceSort(sortOrder) {
-    console.log("sidebar", categoryProducts);
-
     const sortedProducts = [...categoryProducts].sort((a, b) =>
       sortOrder === "asc" ? a.price - b.price : b.price - a.price
     );
@@ -35,7 +32,6 @@ const Sidebar = () => {
   }
 
   function handleRange(priceRange) {
-    console.log(priceRange);
     setValue(priceRange);
     dispatch(FILTER_BY_PRICE({ minPrice: 0, maxPrice: priceRange }));
   }

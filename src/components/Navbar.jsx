@@ -20,10 +20,8 @@ const Navbar = () => {
     if (token.access_token) {
       dispatch(LOGOUT());
       navigate("/login");
-      console.log("this is access token present");
     } else {
       navigate("/login");
-      console.log("access token abasent");
     }
   };
   return (

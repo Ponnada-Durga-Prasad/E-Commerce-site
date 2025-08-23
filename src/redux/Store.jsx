@@ -17,5 +17,4 @@ const store = configureStore({
     address: AddressSlice,
   },
 });
-console.log("redux store data", store.getState());
 export default store;

@@ -21,7 +21,6 @@ const AuthSlice = createSlice({
     },
     TOKEN: (state, action) => {
       state.token = action.payload.token;
-      console.log(state.token);
     },
     LOGOUT: (state) => {
       (state.email = ""), (state.password = ""), (state.token = "");

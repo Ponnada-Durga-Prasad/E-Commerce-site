@@ -30,7 +30,6 @@ const Home = () => {
     (async () => {
       const data = await getAllProducts();
       const categories = await getAllCategories();
-      console.log("all categories", categories[0]);
 
       const updatedCategories = [...categories, { id: "5a", name: "all" }];
       dispatch(PRODUCTS_FETCHING_SUCCESS({ products: data }));
