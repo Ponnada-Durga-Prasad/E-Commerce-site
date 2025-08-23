@@ -3,7 +3,7 @@ import { Routes, Route } from "react-router-dom";
 import Cart from "./pages/Cart";
 import WishList from "./pages/WishList";
 import AuthLogin from "./pages/AuthLogin";
-import AuthSignUp from "./pages/authSignUp";
+import AuthSignUp from "./pages/AuthSignUp";
 import AddressPage from "./pages/AddressPage";
 import ConfirmOrder from "./pages/ConfirmOrder";
 import Payment from "./pages/Payment";
